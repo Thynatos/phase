@@ -5,7 +5,7 @@
   "icon": "G",
   "format": "pioneer",
   "version": 1,
-  "updated": "2026-12-27T00:00:00Z",
+  "updated": "2026-12-29T00:00:00Z",
   "source": "https://www.mtggoldfish.com/metagame/pioneer",
   "decks": [
     {
@@ -581,122 +581,6 @@
       ]
     },
     {
-      "name": "Jund Sacrifice",
-      "author": "MTGGoldfish",
-      "colors": [
-        "B",
-        "R",
-        "G"
-      ],
-      "tags": [
-        "pioneer"
-      ],
-      "main": [
-        {
-          "count": 4,
-          "name": "Biotech Specialist"
-        },
-        {
-          "count": 2,
-          "name": "Blood Crypt"
-        },
-        {
-          "count": 4,
-          "name": "Blooming Marsh"
-        },
-        {
-          "count": 4,
-          "name": "Overgrown Tomb"
-        },
-        {
-          "count": 4,
-          "name": "Cauldron Familiar"
-        },
-        {
-          "count": 4,
-          "name": "Deadly Dispute"
-        },
-        {
-          "count": 4,
-          "name": "Greedy Freebooter"
-        },
-        {
-          "count": 4,
-          "name": "Lively Dirge"
-        },
-        {
-          "count": 3,
-          "name": "Mayhem Devil"
-        },
-        {
-          "count": 2,
-          "name": "Stomping Ground"
-        },
-        {
-          "count": 4,
-          "name": "Shambling Ghast"
-        },
-        {
-          "count": 4,
-          "name": "Starting Town"
-        },
-        {
-          "count": 2,
-          "name": "Thoughtseize"
-        },
-        {
-          "count": 4,
-          "name": "Blackcleave Cliffs"
-        },
-        {
-          "count": 4,
-          "name": "The Sackville-Bagginses"
-        },
-        {
-          "count": 2,
-          "name": "Swamp"
-        },
-        {
-          "count": 1,
-          "name": "Umbral Collar Zealot"
-        },
-        {
-          "count": 4,
-          "name": "Witch's Oven"
-        }
-      ],
-      "sideboard": [
-        {
-          "count": 1,
-          "name": "Dark Betrayal"
-        },
-        {
-          "count": 2,
-          "name": "Fatal Push"
-        },
-        {
-          "count": 1,
-          "name": "Go for the Throat"
-        },
-        {
-          "count": 3,
-          "name": "Tormod's Crypt"
-        },
-        {
-          "count": 3,
-          "name": "Witherbloom Charm"
-        },
-        {
-          "count": 3,
-          "name": "Ygra, Eater of All"
-        },
-        {
-          "count": 2,
-          "name": "Thoughtseize"
-        }
-      ]
-    },
-    {
       "name": "Grixis Indomitable Creativity",
       "author": "MTGGoldfish",
       "colors": [
@@ -860,6 +744,122 @@
       ]
     },
     {
+      "name": "Jund Sacrifice",
+      "author": "MTGGoldfish",
+      "colors": [
+        "B",
+        "R",
+        "G"
+      ],
+      "tags": [
+        "pioneer"
+      ],
+      "main": [
+        {
+          "count": 4,
+          "name": "Biotech Specialist"
+        },
+        {
+          "count": 2,
+          "name": "Blood Crypt"
+        },
+        {
+          "count": 4,
+          "name": "Blooming Marsh"
+        },
+        {
+          "count": 4,
+          "name": "Overgrown Tomb"
+        },
+        {
+          "count": 4,
+          "name": "Cauldron Familiar"
+        },
+        {
+          "count": 4,
+          "name": "Deadly Dispute"
+        },
+        {
+          "count": 4,
+          "name": "Greedy Freebooter"
+        },
+        {
+          "count": 4,
+          "name": "Lively Dirge"
+        },
+        {
+          "count": 3,
+          "name": "Mayhem Devil"
+        },
+        {
+          "count": 2,
+          "name": "Stomping Ground"
+        },
+        {
+          "count": 4,
+          "name": "Shambling Ghast"
+        },
+        {
+          "count": 4,
+          "name": "Starting Town"
+        },
+        {
+          "count": 2,
+          "name": "Thoughtseize"
+        },
+        {
+          "count": 4,
+          "name": "Blackcleave Cliffs"
+        },
+        {
+          "count": 4,
+          "name": "The Sackville-Bagginses"
+        },
+        {
+          "count": 2,
+          "name": "Swamp"
+        },
+        {
+          "count": 1,
+          "name": "Umbral Collar Zealot"
+        },
+        {
+          "count": 4,
+          "name": "Witch's Oven"
+        }
+      ],
+      "sideboard": [
+        {
+          "count": 1,
+          "name": "Dark Betrayal"
+        },
+        {
+          "count": 2,
+          "name": "Fatal Push"
+        },
+        {
+          "count": 1,
+          "name": "Go for the Throat"
+        },
+        {
+          "count": 3,
+          "name": "Tormod's Crypt"
+        },
+        {
+          "count": 3,
+          "name": "Witherbloom Charm"
+        },
+        {
+          "count": 3,
+          "name": "Ygra, Eater of All"
+        },
+        {
+          "count": 2,
+          "name": "Thoughtseize"
+        }
+      ]
+    },
+    {
       "name": "Simic Scapeshift",
       "author": "MTGGoldfish",
       "colors": [
@@ -870,8 +870,8 @@
       ],
       "main": [
         {
-          "count": 2,
-          "name": "Aftermath Analyst"
+          "count": 4,
+          "name": "Scapeshift"
         },
         {
           "count": 4,
@@ -882,40 +882,36 @@
           "name": "Arid Archway"
         },
         {
-          "count": 1,
-          "name": "Snow-Covered Forest"
-        },
-        {
-          "count": 4,
-          "name": "Scapeshift"
-        },
-        {
-          "count": 1,
-          "name": "Earth, Sector 001"
-        },
-        {
-          "count": 1,
-          "name": "Urban Retreat"
+          "count": 2,
+          "name": "Boseiju, Who Endures"
         },
         {
           "count": 2,
-          "name": "Forest"
+          "name": "Genesis Device"
         },
         {
-          "count": 1,
-          "name": "Quark's Bar"
+          "count": 4,
+          "name": "Crumbling Vestige"
         },
         {
-          "count": 1,
-          "name": "Q Continuum"
+          "count": 3,
+          "name": "Echoing Deeps"
+        },
+        {
+          "count": 4,
+          "name": "Something Worth Saving"
+        },
+        {
+          "count": 4,
+          "name": "Hedge Maze"
         },
         {
           "count": 1,
           "name": "Ipnu Rivulet"
         },
         {
-          "count": 1,
-          "name": "Otawara, Soaring City"
+          "count": 4,
+          "name": "Lotus Field"
         },
         {
           "count": 4,
@@ -927,31 +923,31 @@
         },
         {
           "count": 1,
-          "name": "Lotus Field"
+          "name": "Mirrorpool"
         },
         {
-          "count": 3,
+          "count": 1,
+          "name": "Otawara, Soaring City"
+        },
+        {
+          "count": 4,
           "name": "Port of Karfell"
         },
         {
-          "count": 3,
-          "name": "Lotus Field"
-        },
-        {
-          "count": 4,
-          "name": "Hedge Maze"
-        },
-        {
           "count": 2,
-          "name": "Genesis Device"
-        },
-        {
-          "count": 4,
-          "name": "Something Worth Saving"
+          "name": "Forest"
         },
         {
           "count": 4,
           "name": "Spelunking"
+        },
+        {
+          "count": 4,
+          "name": "Warp Speed"
+        },
+        {
+          "count": 2,
+          "name": "Artificial Anomaly"
         },
         {
           "count": 1,
@@ -959,49 +955,41 @@
         },
         {
           "count": 2,
-          "name": "Echoing Deeps"
-        },
-        {
-          "count": 4,
-          "name": "Crumbling Vestige"
-        },
-        {
-          "count": 2,
-          "name": "Boseiju, Who Endures"
+          "name": "Aftermath Analyst"
         },
         {
           "count": 1,
-          "name": "Thassa's Oracle"
-        },
-        {
-          "count": 4,
-          "name": "Warp Speed"
+          "name": "Snow-Covered Forest"
         }
       ],
       "sideboard": [
+        {
+          "count": 1,
+          "name": "Engineered Explosives"
+        },
         {
           "count": 2,
           "name": "Ashiok, Dream Render"
         },
         {
-          "count": 2,
-          "name": "Test of Courage"
+          "count": 1,
+          "name": "Mistrise Village"
+        },
+        {
+          "count": 3,
+          "name": "Mystical Dispute"
         },
         {
           "count": 1,
-          "name": "Engineered Explosives"
+          "name": "Boseiju, Who Endures"
         },
         {
           "count": 2,
           "name": "Into the Flood Maw"
         },
         {
-          "count": 3,
-          "name": "Mystical Dispute"
-        },
-        {
-          "count": 2,
-          "name": "Jennifer Walters"
+          "count": 1,
+          "name": "Keen-Eyed Curator"
         },
         {
           "count": 1,
@@ -1010,164 +998,10 @@
         {
           "count": 2,
           "name": "Stock Up"
-        }
-      ]
-    },
-    {
-      "name": "Bant Scapeshift",
-      "author": "MTGGoldfish",
-      "colors": [
-        "G"
-      ],
-      "tags": [
-        "pioneer"
-      ],
-      "main": [
-        {
-          "count": 2,
-          "name": "Aftermath Analyst"
-        },
-        {
-          "count": 4,
-          "name": "Arboreal Grazer"
         },
         {
           "count": 1,
-          "name": "Arid Archway"
-        },
-        {
-          "count": 1,
-          "name": "Boseiju, Who Endures"
-        },
-        {
-          "count": 4,
-          "name": "Crumbling Vestige"
-        },
-        {
-          "count": 2,
-          "name": "Echoing Deeps"
-        },
-        {
-          "count": 2,
-          "name": "Forest"
-        },
-        {
-          "count": 3,
-          "name": "Hedge Maze"
-        },
-        {
-          "count": 4,
-          "name": "Lotus Field"
-        },
-        {
-          "count": 4,
-          "name": "Lumra, Bellow of the Woods"
-        },
-        {
-          "count": 1,
-          "name": "Q Continuum"
-        },
-        {
-          "count": 1,
-          "name": "Memorial to Folly"
-        },
-        {
-          "count": 1,
-          "name": "Otawara, Soaring City"
-        },
-        {
-          "count": 3,
-          "name": "Port of Karfell"
-        },
-        {
-          "count": 4,
-          "name": "Scapeshift"
-        },
-        {
-          "count": 4,
-          "name": "Spelunking"
-        },
-        {
-          "count": 4,
-          "name": "Warp Speed"
-        },
-        {
-          "count": 4,
-          "name": "Something Worth Saving"
-        },
-        {
-          "count": 1,
-          "name": "Thassa's Oracle"
-        },
-        {
-          "count": 1,
-          "name": "Quark's Bar"
-        },
-        {
-          "count": 1,
-          "name": "Temporal Anomaly"
-        },
-        {
-          "count": 1,
-          "name": "Genesis Device"
-        },
-        {
-          "count": 1,
-          "name": "Snow-Covered Forest"
-        },
-        {
-          "count": 1,
-          "name": "Urban Retreat"
-        },
-        {
-          "count": 3,
-          "name": "Lush Portico"
-        },
-        {
-          "count": 1,
-          "name": "Ipnu Rivulet"
-        },
-        {
-          "count": 1,
-          "name": "Earth, Sector 001"
-        }
-      ],
-      "sideboard": [
-        {
-          "count": 3,
-          "name": "Mystical Dispute"
-        },
-        {
-          "count": 2,
-          "name": "Stock Up"
-        },
-        {
-          "count": 2,
-          "name": "Test of Courage"
-        },
-        {
-          "count": 1,
-          "name": "Boseiju, Who Endures"
-        },
-        {
-          "count": 1,
-          "name": "Emrakul, the Promised End"
-        },
-        {
-          "count": 1,
-          "name": "Engineered Explosives"
-        },
-        {
-          "count": 2,
-          "name": "Ashiok, Dream Render"
-        },
-        {
-          "count": 2,
-          "name": "Jennifer Walters"
-        },
-        {
-          "count": 1,
-          "name": "Day of Judgment"
+          "name": "The Wandering Minstrel"
         }
       ]
     },
@@ -1183,39 +1017,7 @@
       "main": [
         {
           "count": 4,
-          "name": "Burst Lightning"
-        },
-        {
-          "count": 1,
-          "name": "Den of the Bugbear"
-        },
-        {
-          "count": 4,
-          "name": "Kumano Faces Kakkazan"
-        },
-        {
-          "count": 4,
-          "name": "Titan's Strength"
-        },
-        {
-          "count": 2,
-          "name": "Ramunap Ruins"
-        },
-        {
-          "count": 4,
-          "name": "Reckless Rage"
-        },
-        {
-          "count": 1,
-          "name": "Rockface Village"
-        },
-        {
-          "count": 4,
           "name": "Monastery Swiftspear"
-        },
-        {
-          "count": 1,
-          "name": "Sokenzan, Crucible of Defiance"
         },
         {
           "count": 4,
@@ -1223,53 +1025,89 @@
         },
         {
           "count": 4,
-          "name": "Sunspine Lynx"
+          "name": "Boltwave"
+        },
+        {
+          "count": 4,
+          "name": "Ghitu Lavarunner"
+        },
+        {
+          "count": 4,
+          "name": "Wizard's Lightning"
+        },
+        {
+          "count": 4,
+          "name": "Ramunap Ruins"
         },
         {
           "count": 1,
-          "name": "The Legend of Roku"
+          "name": "Sokenzan, Crucible of Defiance"
         },
         {
-          "count": 14,
+          "count": 4,
+          "name": "Kumano Faces Kakkazan"
+        },
+        {
+          "count": 1,
+          "name": "Spikefield Hazard"
+        },
+        {
+          "count": 4,
+          "name": "Den of the Bugbear"
+        },
+        {
+          "count": 4,
+          "name": "Light Up the Stage"
+        },
+        {
+          "count": 4,
+          "name": "Stingcaster Mage"
+        },
+        {
+          "count": 10,
           "name": "Mountain"
         },
         {
           "count": 4,
-          "name": "Screaming Nemesis"
+          "name": "Burst Lightning"
         },
         {
           "count": 4,
-          "name": "Emberheart Challenger"
-        },
-        {
-          "count": 4,
-          "name": "Mutavault"
+          "name": "Slickshot Show-Off"
         }
       ],
       "sideboard": [
         {
           "count": 3,
-          "name": "Pyroclasm"
-        },
-        {
-          "count": 2,
           "name": "Redcap Melee"
         },
         {
-          "count": 3,
+          "count": 2,
           "name": "Scorching Shot"
         },
         {
-          "count": 3,
+          "count": 4,
           "name": "Magebane Lizard"
         },
         {
           "count": 1,
-          "name": "The Legend of Roku"
+          "name": "Sunspine Lynx"
         },
         {
-          "count": 3,
-          "name": "Soul-Guide Lantern"
+          "count": 2,
+          "name": "Essence Burn"
+        },
+        {
+          "count": 1,
+          "name": "Rampaging Ferocidon"
+        },
+        {
+          "count": 1,
+          "name": "Weathered Runestone"
+        },
+        {
+          "count": 1,
+          "name": "Screaming Nemesis"
         }
       ]
     },
@@ -1297,8 +1135,8 @@
           "name": "Moon-Circuit Hacker"
         },
         {
-          "count": 4,
-          "name": "Gloomlake Verge"
+          "count": 2,
+          "name": "Fatal Push"
         },
         {
           "count": 1,
@@ -1321,7 +1159,7 @@
           "name": "Watery Grave"
         },
         {
-          "count": 4,
+          "count": 2,
           "name": "Fatal Push"
         },
         {
@@ -1353,10 +1191,6 @@
           "name": "Bitter Triumph"
         },
         {
-          "count": 4,
-          "name": "Thoughtseize"
-        },
-        {
           "count": 1,
           "name": "Mutavault"
         },
@@ -1375,6 +1209,14 @@
         {
           "count": 1,
           "name": "Spell Pierce"
+        },
+        {
+          "count": 4,
+          "name": "Gloomlake Verge"
+        },
+        {
+          "count": 4,
+          "name": "Thoughtseize"
         }
       ],
       "sideboard": [
@@ -1387,8 +1229,8 @@
           "name": "Sheoldred, the Apocalypse"
         },
         {
-          "count": 1,
-          "name": "Spell Pierce"
+          "count": 3,
+          "name": "Leyline of the Void"
         },
         {
           "count": 1,
@@ -1397,14 +1239,6 @@
         {
           "count": 2,
           "name": "Ashiok, Dream Render"
-        },
-        {
-          "count": 2,
-          "name": "Duress"
-        },
-        {
-          "count": 2,
-          "name": "Unlicensed Hearse"
         },
         {
           "count": 1,
@@ -1417,6 +1251,168 @@
         {
           "count": 2,
           "name": "Change the Equation"
+        },
+        {
+          "count": 2,
+          "name": "Duress"
+        }
+      ]
+    },
+    {
+      "name": "Bant Scapeshift",
+      "author": "MTGGoldfish",
+      "colors": [
+        "G"
+      ],
+      "tags": [
+        "pioneer"
+      ],
+      "main": [
+        {
+          "count": 2,
+          "name": "Forest"
+        },
+        {
+          "count": 2,
+          "name": "Echoing Deeps"
+        },
+        {
+          "count": 4,
+          "name": "Lumra, Bellow of the Woods"
+        },
+        {
+          "count": 4,
+          "name": "Scapeshift"
+        },
+        {
+          "count": 1,
+          "name": "Boseiju, Who Endures"
+        },
+        {
+          "count": 1,
+          "name": "Genesis Device"
+        },
+        {
+          "count": 3,
+          "name": "Hedge Maze"
+        },
+        {
+          "count": 4,
+          "name": "Lotus Field"
+        },
+        {
+          "count": 3,
+          "name": "Lush Portico"
+        },
+        {
+          "count": 1,
+          "name": "Otawara, Soaring City"
+        },
+        {
+          "count": 1,
+          "name": "Q Continuum"
+        },
+        {
+          "count": 1,
+          "name": "Quark's Bar"
+        },
+        {
+          "count": 1,
+          "name": "Thassa's Oracle"
+        },
+        {
+          "count": 1,
+          "name": "Urban Retreat"
+        },
+        {
+          "count": 2,
+          "name": "Aftermath Analyst"
+        },
+        {
+          "count": 1,
+          "name": "Arid Archway"
+        },
+        {
+          "count": 1,
+          "name": "Ipnu Rivulet"
+        },
+        {
+          "count": 1,
+          "name": "Memorial to Folly"
+        },
+        {
+          "count": 3,
+          "name": "Port of Karfell"
+        },
+        {
+          "count": 4,
+          "name": "Spelunking"
+        },
+        {
+          "count": 1,
+          "name": "Snow-Covered Forest"
+        },
+        {
+          "count": 1,
+          "name": "Temporal Anomaly"
+        },
+        {
+          "count": 4,
+          "name": "Warp Speed"
+        },
+        {
+          "count": 4,
+          "name": "Arboreal Grazer"
+        },
+        {
+          "count": 4,
+          "name": "Crumbling Vestige"
+        },
+        {
+          "count": 4,
+          "name": "Something Worth Saving"
+        },
+        {
+          "count": 1,
+          "name": "Earth, Sector 001"
+        }
+      ],
+      "sideboard": [
+        {
+          "count": 1,
+          "name": "Engineered Explosives"
+        },
+        {
+          "count": 2,
+          "name": "Jennifer Walters"
+        },
+        {
+          "count": 3,
+          "name": "Mystical Dispute"
+        },
+        {
+          "count": 2,
+          "name": "Test of Courage"
+        },
+        {
+          "count": 1,
+          "name": "Boseiju, Who Endures"
+        },
+        {
+          "count": 2,
+          "name": "Ashiok, Dream Render"
+        },
+        {
+          "count": 1,
+          "name": "Day of Judgment"
+        },
+        {
+          "count": 1,
+          "name": "Emrakul, the Promised End"
+        },
+        {
+          "count": 2,
+          "name": "Stock Up"
         }
       ]
     }
